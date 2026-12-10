@@ -1,0 +1,33 @@
+# Python byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Datasets, checkpoints, logs, and experiment outputs
+data/
+datasets/
+checkpoints/
+results*/
+*.pth
+*.pt
+*.ckpt
+*.log
+log.txt
+*.out
+*.png
+*.jpg
+*.pdf

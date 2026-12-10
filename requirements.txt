@@ -1,0 +1,12 @@
+# Core deep learning framework (requires torchvision >= 0.14 for RegNet_Y_800MF_Weights)
+torch>=1.13.0
+torchvision>=0.14.0
+
+# Data loading, image processing, and metrics
+numpy>=1.21.0,<2.0.0
+opencv-python>=4.5.0
+
+# Progress bar, complexity profiling (FLOPs/Params), and plotting
+tqdm>=4.62.0
+thop>=0.1.1
+matplotlib>=3.5.0
