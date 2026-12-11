@@ -1,6 +1,5 @@
 # BasisCD: Learning a Shared Relational Basis for Unified Multi-Domain Change Detection
 
-Official PyTorch implementation of the AAAI 2027 paper:
 
 > **BasisCD: Learning a Shared Relational Basis for Unified Multi-Domain Change Detection**  
 > Qing-Ling Shu, Wei Lu, Si-Bao Chen*  
