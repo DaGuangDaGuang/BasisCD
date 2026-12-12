@@ -90,7 +90,6 @@ CUDA_VISIBLE_DEVICES=0 python tools/train_MCD.py \
     --steps_per_epoch 200 \
     --max_epochs 200 \
     --lr 3e-4 \
-    --seed 2023 \
     --savedir ./checkpoints/basiscd_main
 ```
 
@@ -119,7 +118,6 @@ CUDA_VISIBLE_DEVICES=0 python tools/train_MCD_finetune.py \
     --savedir ./checkpoints/basiscd_main/finetune \
     --lr 1e-5 \
     --max_epochs 10 \
-    --seed 2333
 ```
 
 > Note: `train_MCD_finetune.py` performs 10-epoch fine-tuning with horizontal-flip self-distillation (`self_kd_loss`), `RandomRotate90`, and domain sampling weights (`--sample_weights`), selecting the best checkpoint by four-domain validation Avg. F1.
