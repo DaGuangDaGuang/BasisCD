@@ -45,7 +45,7 @@ pip install -r requirements.txt
 
 ## Dataset Preparation
 
-Prepare the five benchmarks — **LEVIR-CD**, **WHU-CD**, **HTCD** (8:1:1 stratified split), **VisNIR-HCD**, and **XiongAn** — using the following directory structure for each dataset root:
+Prepare the five benchmarks — **LEVIR-CD**, **WHU-CD**, **HTCD**, **VisNIR-HCD**, and **XiongAn** — using the following directory structure for each dataset root:
 
 ```text
 <DATASET_ROOT>/
