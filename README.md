@@ -54,7 +54,7 @@ Prepare the five benchmarks — **LEVIR-CD**, **WHU-CD**, **HTCD**, **VisNIR-HCD
 │   ├── B/            # Post-temporal images
 │   ├── label/        # Binary change masks (0 / 255)
 │   └── list/
-│       └── train.txt # One image filename per line (optionally: filename,opt_flag,sar_flag)
+│       └── train.txt # One image filename per line
 ├── val/              # (Required for LEVIR-CD, WHU-CD, HTCD, VisNIR-HCD; XiongAn has no official val split)
 │   ├── A/
 │   ├── B/
